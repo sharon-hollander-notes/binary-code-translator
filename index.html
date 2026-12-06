@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binary Code Translator: How to Read Binary by Hand</title>
+<style>body{font-family:Georgia,serif;max-width:680px;margin:40px auto;padding:0 18px;line-height:1.65;color:#222}h1{line-height:1.25}code{background:#f2f2f2;padding:1px 5px}</style>
+</head>
+<body>
+<h1>Binary Code Translator: How to Read Binary by Hand</h1>
+<p>Binary uses only two digits, 0 and 1. Computers store each letter as a group of 8 bits called a byte, using the ASCII code.</p>
+<h2>Read one letter in 30 seconds</h2>
+<p>Each of the 8 positions has a value: 128, 64, 32, 16, 8, 4, 2, 1. Add the values where you see a 1. <code>01001000</code> is 64 + 8 = 72, and 72 is the letter H in ASCII.</p>
+<p>Capital letters run from 65 (A) to 90 (Z). Lowercase letters are 32 higher, so <code>01101000</code> (104) is a lowercase h.</p>
+<h2>Common mistakes</h2>
+<ul><li>Dropping the leading zero: every letter needs all 8 bits.</li><li>Reading groups without spaces: split long strings into blocks of 8 first.</li><li>Mixing up numbers and digits: the character "1" is 49 (<code>00110001</code>), not 1.</li></ul>
+<p>For long messages, a <a href="https://themorselab.com/binary-code-translator/">binary code translator</a> converts both ways in one step.</p>
+</body>
+</html>
